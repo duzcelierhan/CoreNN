@@ -1,0 +1,39 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "CoreNN.GpuTests/1.0.0": {
+        "dependencies": {
+          "CoreNN-GPU": "1.0.0"
+        },
+        "runtime": {
+          "CoreNN.GpuTests.dll": {}
+        }
+      },
+      "CoreNN-GPU/1.0.0": {
+        "runtime": {
+          "CoreNN-GPU.dll": {
+            "assemblyVersion": "1.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "CoreNN.GpuTests/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "CoreNN-GPU/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

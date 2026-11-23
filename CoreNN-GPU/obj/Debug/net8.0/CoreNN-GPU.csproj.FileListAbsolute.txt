@@ -1,0 +1,11 @@
+/opt/data/CoreNN-GPU/CoreNN-GPU/obj/Debug/net8.0/CoreNN-GPU.GeneratedMSBuildEditorConfig.editorconfig
+/opt/data/CoreNN-GPU/CoreNN-GPU/obj/Debug/net8.0/CoreNN-GPU.AssemblyInfoInputs.cache
+/opt/data/CoreNN-GPU/CoreNN-GPU/obj/Debug/net8.0/CoreNN-GPU.AssemblyInfo.cs
+/opt/data/CoreNN-GPU/CoreNN-GPU/obj/Debug/net8.0/CoreNN-GPU.csproj.CoreCompileInputs.cache
+/opt/data/CoreNN-GPU/CoreNN-GPU/bin/Debug/net8.0/CoreNN-GPU.deps.json
+/opt/data/CoreNN-GPU/CoreNN-GPU/bin/Debug/net8.0/CoreNN-GPU.dll
+/opt/data/CoreNN-GPU/CoreNN-GPU/bin/Debug/net8.0/CoreNN-GPU.pdb
+/opt/data/CoreNN-GPU/CoreNN-GPU/obj/Debug/net8.0/CoreNN-GPU.dll
+/opt/data/CoreNN-GPU/CoreNN-GPU/obj/Debug/net8.0/refint/CoreNN-GPU.dll
+/opt/data/CoreNN-GPU/CoreNN-GPU/obj/Debug/net8.0/CoreNN-GPU.pdb
+/opt/data/CoreNN-GPU/CoreNN-GPU/obj/Debug/net8.0/ref/CoreNN-GPU.dll

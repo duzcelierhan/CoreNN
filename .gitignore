@@ -1,0 +1,30 @@
+# Build artifacts
+/bin/
+/obj/
+
+# NuGet packages
+/[Pp]ackages/*
+!/[Pp]ackages/Configurations/*
+
+# Visual Studio
+.vs/
+*.sln
+*.suo
+
+# Test results
+/TestResults/
+*.trx
+*.testresult
+
+# IDE
+.idea/
+*.csproj.user
+
+# Documentation (optional)
+/*.md
+
+# CUDA
+/CUDA Kernels/
+
+# CoreNN-GPU specific
+/CoreNN-GPU.sln

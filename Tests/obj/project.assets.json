@@ -1,0 +1,94 @@
+{
+  "version": 3,
+  "targets": {
+    "net8.0": {
+      "CoreNN-GPU/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v8.0",
+        "compile": {
+          "bin/placeholder/CoreNN-GPU.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/CoreNN-GPU.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "CoreNN-GPU/1.0.0": {
+      "type": "project",
+      "path": "../CoreNN-GPU/CoreNN-GPU.csproj",
+      "msbuildProject": "../CoreNN-GPU/CoreNN-GPU.csproj"
+    }
+  },
+  "projectFileDependencyGroups": {
+    "net8.0": [
+      "CoreNN-GPU >= 1.0.0"
+    ]
+  },
+  "packageFolders": {
+    "/opt/data/home/.nuget/packages/": {}
+  },
+  "project": {
+    "version": "1.0.0",
+    "restore": {
+      "projectUniqueName": "/opt/data/CoreNN-GPU/Tests/CoreNN.GpuTests.csproj",
+      "projectName": "CoreNN.GpuTests",
+      "projectPath": "/opt/data/CoreNN-GPU/Tests/CoreNN.GpuTests.csproj",
+      "packagesPath": "/opt/data/home/.nuget/packages/",
+      "outputPath": "/opt/data/CoreNN-GPU/Tests/obj/",
+      "projectStyle": "PackageReference",
+      "configFilePaths": [
+        "/opt/data/home/.nuget/NuGet/NuGet.Config"
+      ],
+      "originalTargetFrameworks": [
+        "net8.0"
+      ],
+      "sources": {
+        "https://api.nuget.org/v3/index.json": {}
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "projectReferences": {
+            "/opt/data/CoreNN-GPU/CoreNN-GPU/CoreNN-GPU.csproj": {
+              "projectPath": "/opt/data/CoreNN-GPU/CoreNN-GPU/CoreNN-GPU.csproj"
+            }
+          }
+        }
+      },
+      "warningProperties": {
+        "warnAsError": [
+          "NU1605"
+        ]
+      },
+      "restoreAuditProperties": {
+        "enableAudit": "true",
+        "auditLevel": "low",
+        "auditMode": "direct"
+      }
+    },
+    "frameworks": {
+      "net8.0": {
+        "targetAlias": "net8.0",
+        "imports": [
+          "net461",
+          "net462",
+          "net47",
+          "net471",
+          "net472",
+          "net48",
+          "net481"
+        ],
+        "assetTargetFallback": true,
+        "warn": true,
+        "frameworkReferences": {
+          "Microsoft.NETCore.App": {
+            "privateAssets": "all"
+          }
+        },
+        "runtimeIdentifierGraphPath": "/opt/data/home/.dotnet/sdk/8.0.428/PortableRuntimeIdentifierGraph.json"
+      }
+    }
+  }
+}
